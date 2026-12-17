@@ -1,0 +1,9 @@
+{
+    "assets": { "directory": "./dist/public/" },
+    "compatibility_date": "2026-12-10",
+    "main": "./dist/worker/worker.js",
+    "name": "personal-website",
+
+    // Bun has already bundled the Worker, so upload it unchanged
+    "no_bundle": true
+}

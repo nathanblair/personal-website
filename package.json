@@ -1,0 +1,16 @@
+{
+    "private": true,
+    "type": "module",
+    "devDependencies": {
+        "@types/bun": "< 2.0.0",
+        "bun-plugin-tailwind": "^0.1.2",
+        "miniflare": "< 6.0.0",
+        "svelte": "< 6.0.0",
+        "tailwindcss": "< 5.0.0"
+    },
+    "scripts": {
+        "build": "bun run lib/build.ts",
+        "check": "bun check",
+        "dev": "bun --hot api/src/server.ts"
+    }
+}

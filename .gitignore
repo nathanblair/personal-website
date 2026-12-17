@@ -1,0 +1,18 @@
+node_modules
+
+# Output
+.output
+.wrangler
+.cloudflare
+/dist
+/build
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.*
+!.env.example
+!.env.test

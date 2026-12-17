@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE xml>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" aria-label="title">
+  <path
+        d="M51.5 13L18.2 13L23.75 18.8L48.1 18.8L52.2 22.9L52.2 33.1L37.43 33.1L42.97 38.9L52.2 38.9L52.2 48.55L58 54.61L58 19.5Z"
+        fill="#1E1B2E"
+    />
+  <path
+        d="M51.5 13L18.2 13L23.75 18.8L48.1 18.8L52.2 22.9L52.2 33.1L37.43 33.1L42.97 38.9L52.2 38.9L52.2 48.55L58 54.61L58 19.5Z"
+        fill="#6366F1"
+        transform="rotate(180 36 36)"
+    />
+</svg>
