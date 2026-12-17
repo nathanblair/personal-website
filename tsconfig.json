@@ -3,7 +3,6 @@
     "compilerOptions": {
         "allowImportingTsExtensions": true,
         "allowJs": true,
-        "jsx": "react-jsx",
         // Environment setup & latest features
         "lib": ["ESNext", "DOM", "DOM.Iterable"],
         "module": "Preserve",
@@ -25,16 +24,7 @@
         // Best practices
         "strict": true,
         "target": "ESNext",
-        "types": ["bun"],
-        "verbatimModuleSyntax": true,
-
-        "paths": {
-            "@api/*": ["./api/*"],
-            "@app/*": ["./app/*"],
-            "@assets/*": ["./app/assets/*"],
-            "@components/*": ["./app/components/*"],
-            "@styles/*": ["./app/styles/*"],
-            "@themes/*": ["./app/themes/*"]
-        }
+        "types": ["bun-types"],
+        "verbatimModuleSyntax": true
     }
 }

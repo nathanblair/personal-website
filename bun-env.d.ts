@@ -1,9 +1,5 @@
 declare module "*.css" {}
 
-declare module "site.pages" {
-  export const pages: Record<string, import("svelte").Component>
-}
-
 declare module "*.svg" {
   const path: `${string}.svg`
   export = path

@@ -8,5 +8,5 @@
 
 <article>
   <h1>{title}</h1>
-  <p>{content}</p>
+  <div class="markdown-body">{@html content}</div>
 </article>

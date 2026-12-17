@@ -1,0 +1,4 @@
+[tools]
+cargo-binstall = "latest"
+"cargo:cocogitto" = "latest"
+"github:oven-sh/bun" = { version = "canary", prerelease = true }
