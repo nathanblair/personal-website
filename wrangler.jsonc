@@ -5,5 +5,7 @@
     "name": "personal-website",
 
     // Bun has already bundled the Worker, so upload it unchanged
-    "no_bundle": true
+    "no_bundle": true,
+
+    "previews": {}
 }
