@@ -1,5 +1,6 @@
 {
     "assets": { "directory": "./dist/public/" },
+
     "compatibility_date": "2026-12-10",
     "main": "./dist/worker/index.js",
     "name": "personal-website",

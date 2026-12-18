@@ -1,5 +1,5 @@
 {
-    "include": ["api", "app", "lib", "bun-env.d.ts"],
+    "include": ["api", "app", "bun-env.d.ts"],
     "compilerOptions": {
         "allowImportingTsExtensions": true,
         "allowJs": true,

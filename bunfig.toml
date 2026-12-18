@@ -1,4 +1,2 @@
-preload = ["./lib/svelte.ts"]
-
 [serve.static]
 plugins = ["bun-plugin-tailwind"]

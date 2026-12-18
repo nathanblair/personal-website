@@ -16,7 +16,7 @@ body::before {
   z-index: -1;
   pointer-events: none;
   content: "";
-  background: url("../assets/favicon.svg");
+  background: url("../static/favicon.svg");
   background-size: 256px;
   opacity: 0.05;
   transform: rotate(-12deg) scale(1.35);
