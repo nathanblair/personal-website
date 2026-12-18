@@ -1,0 +1,29 @@
+{
+    "include": ["build", "bun-env.d.ts", "config", "plugins", "render", "routes"],
+    "compilerOptions": {
+        "allowImportingTsExtensions": true,
+        "allowJs": true,
+        // Environment setup & latest features
+        "lib": ["ESNext", "DOM", "DOM.Iterable"],
+        "module": "Preserve",
+        "moduleDetection": "force",
+
+        // Bundler mode
+        "moduleResolution": "bundler",
+        "noEmit": true,
+        "noFallthroughCasesInSwitch": true,
+        "noImplicitOverride": true,
+        "noPropertyAccessFromIndexSignature": false,
+        "noUncheckedIndexedAccess": true,
+
+        // Some stricter flags (disabled by default)
+        "noUnusedLocals": true,
+        "noUnusedParameters": true,
+        "skipLibCheck": true,
+
+        "strict": true,
+        "target": "ESNext",
+        "types": ["bun-types"],
+        "verbatimModuleSyntax": true
+    }
+}

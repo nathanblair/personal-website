@@ -1,0 +1,13 @@
+{
+    "name": "@sonic-original-software/bunkit",
+    "type": "module",
+    "bin": {
+        "kit-build": "./build/write.ts",
+        "kit-dev": "./server"
+    },
+    "devDependencies": {
+        "bun-types": ">=1.5.0-canary.0 <2.0.0",
+        "rou3": "^1.0.0",
+        "unrouting": "^0.3.3"
+    }
+}

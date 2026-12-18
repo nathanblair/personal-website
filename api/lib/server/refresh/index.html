@@ -1,0 +1,4 @@
+<script>
+  new WebSocket(`ws://${location.host}/refresh`).onmessage = () =>
+    location.reload()
+</script>
